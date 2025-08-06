@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mathi's Portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Raleway:wght@300;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      /* font-family: 'Raleway', sans-serif; */
+    }
+
+    body {
+      margin: 0;
+  padding: 0;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(to bottom right, #b8f2e6, #a0d9d3);
+      color: #333;
+     
+    }
+
+    .container {
+      backdrop-filter: blur(15px);
+      background-color: rgba(255, 255, 255, 0.2);
+      border-radius: 20px;
+      padding: 40px;
+      text-align: center;
+      width: 90%;
+      max-width: 800px;
+      box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+      margin-bottom: 40px;
+    }
+
+    .profile-pic {
+      width: 150px;
+      height: 150px;
+      object-fit: cover;
+      border-radius: 50%;
+      border: 4px solid white;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+      margin-bottom: 20px;
+    }
+
+    h1 {
+      font-size: 2.5rem;
+      color: #2b2b2b;
+      margin-bottom: 10px;
+    }
+
+    p.subtitle {
+      font-size: 1.1rem;
+      color: #555;
+      margin-bottom: 30px;
+    }
+
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 15px;
+      margin-bottom: 20px;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: #2b2b2b;
+      font-weight: 600;
+      transition: color 0.3s;
+    }
+
+    nav a:hover {
+      color: #007f7f;
+    }
+    .add {
+      font-size: 20px;
+      font-weight: 600;
+      margin-bottom: 15px;
+      color: #2b2b2b;
+    }
+
+
+    .search-wrapper {
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0 auto;
+      width: 100%;
+      max-width: 500px;
+    }
+
+    .search-bar {
+      width: 100%;
+      padding: 12px 40px 12px 20px;
+      border-radius: 30px;
+      border: 1px solid rgba(0,0,0,0.1);
+      background-color: rgba(255, 255, 255, 0.6);
+      backdrop-filter: blur(8px);
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      font-size: 1rem;
+      outline: none;
+      transition: all 0.3s ease;
+    }
+
+    .search-bar:focus {
+      border-color: #007f7f;
+    }
+
+    .icon-btn {
+      position: absolute;
+      right: 10px;
+      background: none;
+      border: none;
+      cursor: pointer;
+      color: #555;
+      font-size: 1.1rem;
+      transition: color 0.3s ease;
+    }
+
+    .icon-btn:hover {
+      color: #007f7f;
+    }
+    #clearBtn {
+    right: 50px;  /* Adjust clear button position */
+  }
+
+    .info-cards {
+
+      display: none;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 25px;
+      width: 100%;
+      max-width: 1100px;
+    }
+
+    .card {
+      display: block;
+      text-decoration: none;
+      background: rgba(255, 255, 255, 0.15);
+      backdrop-filter: blur(12px);
+      border-radius: 20px;
+      padding: 25px;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
+      color: #2b2b2b;
+      transition: all 0.4s ease;
+      border: 1px solid rgba(255, 255, 255, 0.3);
+      cursor: pointer;
+    }
+
+    .card:hover {
+      transform: scale(1.05);
+      background: rgba(255, 255, 255, 0.3);
+      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.2);
+    }
+
+    .card h2 {
+      margin-bottom: 15px;
+      font-size: 1.5rem;
+      color: #000;
+    }
+
+    .card p {
+      color: #333;
+      line-height: 1.6;
+    }
+
+    .hidden {
+      display: none !important;
+    }
+
+    @media (max-width: 500px) {
+      nav a {
+        display: block;
+        width: 100%;
+        text-align: center;
+        padding: 5px 0;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <img src="Mathi1.png" alt="Mathi Profile Picture" class="profile-pic" />
+    <h1>Mathi Prakash K</h1>
+    <p class="subtitle">Software Developer | Web Enthusiast</p>
+    
+    <!-- Navigation -->
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="skills.html">Skills</a>
+      <a href="education.html">Education</a>
+      <a href="projects.html">Projects</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+
+    
+    <p class="add">Search Here to Know About me 🢃</p>
+
+    <!-- Search Bar -->
+    <div class="search-wrapper">
+      <input type="text" class="search-bar" id="searchInput" placeholder="Search..(e.g.,home,about,skills,education,projects,contact)">
+      <button class="icon-btn" id="micBtn" title="Speak to search">🎤</button>
+      <button class="icon-btn" id="clearBtn" style="right: 35px;" title="Clear search">❌</button>
+    </div>
+  </div>
+
+  <!-- Info Cards -->
+  <section class="info-cards" id="cardContainer">
+    <a href="index.html" class="card">
+      <h2>🏠 Home</h2>
+      <p>Return to the homepage and view my profile overview.</p>
+    </a>
+  
+    <a href="about.html" class="card">
+      <h2>👤 Profile</h2>
+      <p>Learn more about my background, interests, and journey.</p>
+    </a>
+  
+    <a href="skills.html" class="card">
+      <h2>🛠️ Skills</h2>
+      <p>Check out the technical and soft skills I bring to the table.</p>
+    </a>
+  
+    <a href="education.html" class="card">
+      <h2>🎓 Education</h2>
+      <p>Explore my academic background and achievements.</p>
+    </a>
+  
+    <a href="projects.html" class="card">
+      <h2>💻 Projects</h2>
+      <p>View some of the projects I’ve built and contributed to.</p>
+    </a>
+  
+    <a href="contact.html" class="card">
+      <h2>📞 Contact</h2>
+      <p>Get in touch with me via email, LinkedIn, or GitHub.</p>
+    </a>
+  </section>
+  
+
+  <!-- Scripts -->
+   <script>
+   const searchInput = document.getElementById('searchInput');
+const cards = document.querySelectorAll('.card');
+const micBtn = document.getElementById('micBtn');
+const clearBtn = document.getElementById('clearBtn');
+
+// Predefined page mappings
+const pageMappings = {
+  "home": "index.html",
+  "profile": "about.html",
+  "skills": "skills.html",
+  "education": "education.html",
+  "projects": "projects.html",
+  "contact": "contact.html"
+};
+
+// Live search filter
+searchInput.addEventListener('input', function () {
+  const query = this.value.toLowerCase();
+
+  // If the query matches a predefined keyword, navigate to the corresponding page
+  if (pageMappings[query]) {
+    window.location.href = pageMappings[query];
+    return;
+  }
+
+  // Filter cards based on search query
+  cards.forEach(card => {
+    const text = card.innerText.toLowerCase();
+    card.classList.toggle('hidden', !text.includes(query));
+  });
+});
+
+// Clear button
+clearBtn.addEventListener('click', () => {
+  searchInput.value = '';
+  searchInput.dispatchEvent(new Event('input'));
+});
+
+// Voice search using Web Speech API
+micBtn.addEventListener('click', () => {
+  if ('webkitSpeechRecognition' in window) {
+    const recognition = new webkitSpeechRecognition();
+    recognition.lang = 'en-US';
+    recognition.interimResults = false;
+    recognition.maxAlternatives = 1;
+
+    recognition.start();
+
+    recognition.onresult = function (event) {
+      const transcript = event.results[0][0].transcript.toLowerCase();
+      searchInput.value = transcript;
+      searchInput.dispatchEvent(new Event('input'));
+    };
+
+    recognition.onerror = function (event) {
+      alert('Speech recognition error: ' + event.error);
+    };
+  } else {
+    alert('Sorry, your browser does not support speech recognition.');
+  }
+});
+
+// Enter key press navigation
+searchInput.addEventListener('keypress', function (event) {
+  if (event.key === 'Enter') {
+    const query = searchInput.value.toLowerCase();
+
+    // If the query matches a predefined keyword, navigate to the corresponding page
+    if (pageMappings[query]) {
+      window.location.href = pageMappings[query];
+    }
+  }
+});
+
+   </script>
+ </body>
+</html>

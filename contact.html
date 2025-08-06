@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Me</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css" rel="stylesheet">
+    
+    <style>
+        * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(to bottom right, #b8f2e6, #a0d9d3);
+    color: #333;
+    padding: 40px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.container {
+    backdrop-filter: blur(15px);
+    background-color: rgba(255, 255, 255, 0.2);
+    border-radius: 20px;
+    padding: 40px;
+    width: 100%;
+    max-width: 1200px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+h1 {
+    font-size: 2.5rem;
+    color: #2b2b2b;
+    margin-bottom: 10px;
+}
+
+p.subtitle {
+    font-size: 1.1rem;
+    color: #555;
+    margin-bottom: 30px;
+}
+
+.contact-wrapper {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 30px;
+    gap: 20px;
+}
+
+.contact-info, .contact-form {
+    width: 48%;
+    background-color: rgba(255, 255, 255, 0.7);
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.contact-info h3, .contact-form h3 {
+    margin-bottom: 20px;
+    color: #333;
+}
+
+.contact-info ul {
+    list-style: none;
+    padding-left: 0;
+}
+
+.contact-info li {
+    margin: 15px 0;
+    font-size: 1.1rem;
+    color: #555;
+}
+
+.contact-info a {
+    text-decoration: none;
+    color: #007f7f;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+}
+
+.contact-info a:hover {
+    color: #005f5f;
+}
+
+.contact-info i {
+    margin-right: 10px;
+}
+
+.contact-form input, .contact-form textarea {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 1rem;
+}
+
+.contact-form button {
+    width: 100%;
+    padding: 12px;
+    background-color: #007f7f;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 1.1rem;
+    cursor: pointer;
+}
+
+.contact-form button:hover {
+    background-color: #005f5f;
+}
+.home-btn {
+    padding: 12px 20px;
+    background-color: #007f7f;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 1.1rem;
+    cursor: pointer;
+    margin-top: 30px;
+    text-decoration: none;
+}
+
+.home-btn:hover {
+    background-color: #005f5f;
+}
+
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Contact Me</h1>
+        <p class="subtitle">Feel free to get in touch with me through any of the methods below.</p>
+
+        <div class="contact-wrapper">
+            <!-- Left side - Contact Info -->
+            <div class="contact-info">
+                <h3>Get in Touch</h3>
+                <ul>
+                    <li><a href="mailto:mathiprakash.2201129@srec.ac.in"><i class="fas fa-envelope"></i> Email: mathiprakash.2201129@srec.ac.in</a></li>
+                    <li><a href="tel:+919344058066"><i class="fas fa-phone-alt"></i> Phone: +91 9344058066</a></li>
+                    <li><a href="https://www.linkedin.com/in/mathiprakash-k-a01" target="_blank"><i class="fab fa-linkedin"></i> LinkedIn</a></li>
+                    <li><a href="https://github.com/mathiprakashk" target="_blank"><i class="fab fa-github"></i> GitHub</a></li>
+                </ul>
+            </div>
+
+            <!-- Right side - Contact Form -->
+            <div class="contact-form">
+                <h3>Send me a Message</h3>
+                <form action="#">
+                    <input type="text" placeholder="Your Name" required>
+                    <input type="email" placeholder="Your Email" required>
+                    <textarea placeholder="Your Message" required></textarea>
+                    <button type="submit">Send</button>
+                </form>
+            </div>
+        </div>
+        <a href="index.html"><button class="home-btn">Home</button></a>
+    </div>
+</body>
+</html>

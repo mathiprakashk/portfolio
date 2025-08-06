@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="ie=edge">
+  <title>Education</title>
+
+  <!-- Link to Google Fonts for better typography -->
+  <link href="https://fonts.googleapis.com/css2?family=Raleway:wght@400;500;700&display=swap" rel="stylesheet">
+
+  <!-- Link to Font Awesome for icons -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet">
+
+  <!-- Link to AOS for scroll animations -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" rel="stylesheet">
+
+  <!-- Style section -->
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      /* font-family: 'Raleway', sans-serif; */
+    }
+  
+    body {
+      min-height: 100vh;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(to bottom right, #b8f2e6, #a0d9d3);
+      color: #333;
+      padding: 40px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }   
+    
+    .container {
+      backdrop-filter: blur(15px);
+      background-color: rgba(255, 255, 255, 0.2);
+      border-radius: 20px;
+      padding: 40px;
+      text-align: center;
+      width: 100%;
+      max-width: 1200px;
+      box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+    }
+  
+    h1 {
+      font-size: 2.5rem;
+      color: #2b2b2b;
+      margin-bottom: 10px;
+    }
+  
+    p.subtitle {
+      font-size: 1.1rem;
+      color: #555;
+      margin-bottom: 30px;
+    }
+  
+    nav {
+      margin-bottom: 30px;
+    }
+  
+    nav a {
+      text-decoration: none;
+      color: #2b2b2b;
+      font-weight: 600;
+      margin: 0 12px;
+      transition: all 0.3s ease;
+      padding: 6px 12px;
+      border-radius: 8px;
+    }
+  
+    nav a:hover {
+      /* background-color: #fff; */
+      color: #007f7f;
+    }
+
+    header {
+      background-color: #b8f2e6;
+      color: #333;
+      text-align: center;
+      padding: 20px 0;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: 2.5rem;
+    }
+
+    .education-cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+      padding: 20px;
+    }
+
+    .card {
+      background-color: #a0d9d3;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      text-align: center;
+      opacity: 0;
+    }
+
+    .card:hover {
+      transform: scale(1.05);
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+    }
+
+    .card h2 {
+      font-size: 2rem;
+      color: #007f7f;
+      margin: 0;
+    }
+
+    .card h3 {
+      font-size: 1.3rem;
+      margin-top: 10px;
+      font-weight: 500;
+    }
+
+    .card p {
+      font-size: 1rem;
+      color: #555;
+      line-height: 1.6;
+      margin-top: 10px;
+    }
+
+    .card .icon {
+      font-size: 2rem;
+      color: #007f7f;
+      margin-bottom: 10px;
+    }
+
+    footer {
+      background-color: #007f7f;
+      color: white;
+      text-align: center;
+      padding: 10px 0;
+      margin-top: 40px;
+    }
+
+    /* Animation for card appearance */
+    .card[data-aos] {
+      opacity: 1 !important;
+    }
+  </style>
+</head>
+
+<body>
+    <div class="container">
+        <h1>My Education Journey</h1>
+        <p class="subtitle">Explore my educational background and achievements below!</p>
+    
+        <nav>
+          <a href="index.html">Home</a>
+          <a href="about.html">About</a>
+          <a href="skills.html">Skills</a>
+          <a href="education.html">Education</a>
+          <a href="projects.html">Projects</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+    
+
+  <section class="education-cards">
+    <div class="card" data-aos="fade-up" data-aos-delay="100">
+      <i class="fas fa-school icon"></i>
+      <h2>2020</h2>
+      <h3>Sacred Heart Matriculation School</h3>
+      <p>Completed SSLC with distinction. Developed a strong foundation in academics and discipline.</p>
+      <ul>
+        <strong>Percentage:</strong> 91%
+      </ul>
+    </div>
+
+    <div class="card" data-aos="fade-up" data-aos-delay="200">
+      <i class="fas fa-calendar-alt icon"></i>
+      <h2>2022</h2>
+      <h3>ICE King of Kings Hr. Sec. School</h3>
+      <p>Completed HSC in Computer Science. Gained skills in problem-solving and fundamental programming concepts.</p>
+      <ul>
+        <strong>Percentage:</strong> 85.3%
+      </ul>
+    </div>
+
+    <div class="card" data-aos="fade-up" data-aos-delay="300">
+      <i class="fas fa-graduation-cap icon"></i>
+      <h2>2026</h2>
+      <h3>Sri Ramakrishna Engineering College</h3>
+      <p>Pursuing B.Sc. in Computer Science. Learning modern software stacks, IoT, and development frameworks.</p>
+      <ul>
+        <strong>CGPA:</strong> 7.64
+      </ul>
+    </div>
+  </section>
+
+    </div>
+
+  <!-- AOS JavaScript -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+  <script>
+    // Initialize AOS
+    AOS.init();
+  </script>
+
+</body>
+
+</html>

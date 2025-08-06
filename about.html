@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>About Me | Mathi</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(to bottom right, #b8f2e6, #a0d9d3);
+      color: #333;
+    }
+
+    header {
+      padding: 20px;
+      text-align: center;
+      background: rgba(255, 255, 255, 0.3);
+      backdrop-filter: blur(8px);
+      box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+      border-bottom: 4px solid #7fdacc;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 2.5rem;
+      color: #2c6e63;
+    }
+
+    .content {
+      max-width: 900px;
+      margin: 40px auto;
+      padding: 30px;
+      background: rgba(255, 255, 255, 0.6);
+      border-radius: 20px;
+      backdrop-filter: blur(10px);
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+      border-left: 5px solid #70cfc0;
+      border-right: 5px solid #70cfc0;
+    }
+
+    .content h2 {
+      font-size: 1.8rem;
+      margin-bottom: 15px;
+      color: #2f7366;
+    }
+
+    .content p, .content ul {
+      font-size: 1.1rem;
+      line-height: 1.8;
+      text-align: justify;
+    }
+
+    .content ul {
+      padding-left: 20px;
+    }
+
+    .content li {
+      margin-bottom: 10px;
+    }
+
+    .highlight {
+      color: #1e7164;
+      font-weight: bold;
+    }
+
+    .back-button {
+        justify-content: center;
+      display: inline-block;
+      margin-top: 30px;
+      padding: 10px 20px;
+      background-color: #64c9b9;
+      color: white;
+      font-size: 1rem;
+      text-decoration: none;
+      border-radius: 8px;
+      transition: background-color 0.3s ease;
+      text-align: center
+    }
+
+    .back-button:hover {
+      background-color: #4aaea2;
+    }
+    nav a {
+      margin: 0 15px;
+      text-decoration: none;
+      color: #2b2b2b;
+      font-weight: 600;
+      transition: color 0.3s;
+    }
+
+    nav a:hover {
+      color: #007f7f;
+    }
+    nav a:focus {
+  outline: 2px solid #007f7f;
+}
+    .tag-list {
+  max-width: 100vw;
+  overflow: hidden;
+  position: relative;
+  padding-top: 20px;
+}
+
+.loop-slider .inner {
+  display: flex;
+  width: fit-content;
+  animation: loop 20s linear infinite;
+}
+
+.tag {
+  background: #334155;
+  color: #f8fafc;
+  font-size: 0.9rem;
+  border-radius: 0.4rem;
+  padding: 0.6rem 1rem;
+  margin-right: 1rem;
+  white-space: nowrap;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+
+.fade {
+  pointer-events: none;
+  background: linear-gradient(90deg, #b8f2e6, transparent 30%, transparent 70%, #a0d9d3);
+  position: absolute;
+  inset: 0;
+}
+
+@keyframes loop {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+  </style>
+</head>
+<body>
+    <header>
+        <h1>👤 About Me</h1>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="skills.html">Skills</a>
+            <a href="education.html">Education</a>
+            <a href="projects.html">Projects</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </header>
+
+  <div class="content">
+    <h2>About Me</h2>
+    <p>
+      Hello! I'm <span class="highlight">Mathi Prakash K</span>, an aspiring Computer Science engineer studying at <span class="highlight">Sri Ramakrishna Engineering College</span>, Coimbatore. I am a tech enthusiast with a strong interest in <span class="highlight">Web Development</span>, design, and building meaningful digital experiences.
+    </p>
+    <p>
+      I am always curious to learn and explore new technologies. I believe in continuous self-improvement and aim to contribute to a reputed organization where I can apply my knowledge and grow professionally. I’m passionate about frontend development and love creating visually appealing and user-friendly websites.
+    </p>
+
+    <h2>💡 Projects</h2>
+    <ul>
+      <li><strong>Personal Portfolio Website:</strong> Designed and developed a responsive portfolio site using HTML, CSS, and JavaScript to showcase my skills, education, and resume.</li>
+      <li><strong>Smart Fruit Shop System:</strong> A web application where users can place orders, calculate prices, and track transaction history — built using HTML, CSS, JavaScript and connected with MongoDB.</li>
+      <li><strong>Women’s Safety Web App:</strong> Created a safety web app using HTML/CSS/JS with location tracking, SOS alerts, and Google Maps integration to ensure women's safety.</li>
+    </ul>
+
+    <h2>🌐 Passion for Web Development</h2>
+    <p>
+      I enjoy building interactive and dynamic websites that solve real-world problems. My focus is on learning more about modern frameworks like React and backend tools like Node.js and MongoDB. I’m excited to work on full-stack projects and improve user experience through thoughtful design and functionality.
+    </p>
+
+    <p>
+      Apart from coding, I enjoy playing cricket, reading sci-fi novels, and exploring new tech trends. I'm always open to collaboration and new learning opportunities.
+    </p>
+
+    <a href="index.html" class="back-button">⬅ Back to Home</a>
+  </div>
+</body>
+</html>
